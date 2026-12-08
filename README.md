@@ -6,7 +6,7 @@
   width="900"
 />
 
-<br><br>
+<br>
 
 <img
   src="assets/about-life.svg?v=5"
@@ -14,7 +14,7 @@
   width="900"
 />
 
-<br><br>
+<br>
 
 <img
   src="assets/stack.svg?v=5"
@@ -24,6 +24,8 @@
 
 </div>
 
+<br>
+
 <div align="center">
 
 ## 🛠️ Featured Production Platforms
@@ -32,57 +34,57 @@ Production-tested full-stack platforms built for real-world business, education,
 
 </div>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-
-### 🏫 MyZkool
-
-**School ERP & Digital School Platform**
-
-All-in-one digital school ecosystem for institutional websites, fee management, academic administration, communication, and parent-teacher engagement.
-
-**Technology**
-
-React · TypeScript · Vite · Tailwind CSS · Supabase · PostgreSQL · Lucide React
-
-**[🔗 Visit MyZkool](https://my-zkool.vercel.app/)**
-
-    </td>
-    <td width="33%" valign="top">
-
-### 📚 Saket Pustak Kendra
-
-**ERP & Business Management**
-
-Enterprise management platform for inventory, multi-counter sales, bookstore operations, and financial workflows.
-
-**Technology**
-
-React · TypeScript · Node.js · Express · PostgreSQL · Supabase · Drizzle ORM
-
-**[🔗 Visit Platform](https://saketpustakkendra.in/)**
-
-    </td>
-    <td width="33%" valign="top">
-
-### 🌐 FriendVerse
-
-**Social & Content Platform**
-
-Modern content platform for discovering and sharing friendship quotes, wishes, status updates, and interactive greetings.
-
-**Technology**
-
-Next.js · React · TypeScript · Tailwind CSS · Framer Motion · Vercel
-
-**[🔗 Visit FriendVerse](https://frend-verse.vercel.app/)**
-
-    </td>
-  </tr>
-</table>
-
 <br>
+
+<div align="center">
+
+<h3>🏫 MyZkool</h3>
+<b>School ERP &amp; Digital School Platform</b>
+<p>
+  All-in-one digital school ecosystem for institutional websites, fee management,
+  academic administration, communication, and parent-teacher engagement.
+</p>
+<p>
+  <b>Technology</b><br>
+  React · TypeScript · Vite · Tailwind CSS · Supabase · PostgreSQL · Lucide React
+</p>
+<a href="https://my-zkool.vercel.app/"><b>🔗 Visit MyZkool</b></a>
+
+<br><br>
+<hr width="60%">
+<br>
+
+<h3>📚 Saket Pustak Kendra</h3>
+<b>ERP &amp; Business Management</b>
+<p>
+  Enterprise management platform for inventory, multi-counter sales,
+  bookstore operations, and financial workflows.
+</p>
+<p>
+  <b>Technology</b><br>
+  React · TypeScript · Node.js · Express · PostgreSQL · Supabase · Drizzle ORM
+</p>
+<a href="https://saketpustakkendra.in/"><b>🔗 Visit Platform</b></a>
+
+<br><br>
+<hr width="60%">
+<br>
+
+<h3>🌐 FriendVerse</h3>
+<b>Social &amp; Content Platform</b>
+<p>
+  Modern content platform for discovering and sharing friendship quotes,
+  wishes, status updates, and interactive greetings.
+</p>
+<p>
+  <b>Technology</b><br>
+  Next.js · React · TypeScript · Tailwind CSS · Framer Motion · Vercel
+</p>
+<a href="https://frend-verse.vercel.app/"><b>🔗 Visit FriendVerse</b></a>
+
+</div>
+
+<br><br>
 
 <div align="center">
 
@@ -92,7 +94,7 @@ Next.js · React · TypeScript · Tailwind CSS · Framer Motion · Vercel
   width="900"
 />
 
-<br><br>
+<br>
 
 <img
   src="assets/connect.svg?v=5"
