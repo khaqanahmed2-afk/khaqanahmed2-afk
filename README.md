@@ -1,13 +1,10 @@
 <div align="center">
 
-<a href="https://github.com/khaqanahmed2-afk">
-  <img
-    src="assets/hero.svg?v=5"
-    alt="Khaqan Ahmad, Founder and Product Lead at MyZkool"
-    width="900"
-    style="max-width:100%;height:auto;"
-  />
-</a>
+<img
+  src="assets/hero.svg?v=5"
+  alt="Khaqan Ahmad, Founder and Product Lead at MyZkool"
+  width="900"
+/>
 
 <br><br>
 
@@ -15,7 +12,6 @@
   src="assets/about-life.svg?v=5"
   alt="About Khaqan Ahmad, professional strengths and focus areas"
   width="900"
-  style="max-width:100%;height:auto;"
 />
 
 <br><br>
@@ -24,14 +20,17 @@
   src="assets/stack.svg?v=5"
   alt="Production architecture and technology ecosystem"
   width="900"
-  style="max-width:100%;height:auto;"
 />
 
 </div>
 
+<div align="center">
+
 ## 🛠️ Featured Production Platforms
 
-Production tested full stack platforms built for real world business, education, commerce, and institutional workflows.
+Production-tested full-stack platforms built for real-world business, education, commerce, and institutional workflows.
+
+</div>
 
 <table>
   <tr>
@@ -41,7 +40,7 @@ Production tested full stack platforms built for real world business, education,
 
 **School ERP & Digital School Platform**
 
-All in one digital school ecosystem for institutional websites, fee management, academic administration, communication, and parent teacher engagement.
+All-in-one digital school ecosystem for institutional websites, fee management, academic administration, communication, and parent-teacher engagement.
 
 **Technology**
 
@@ -56,7 +55,7 @@ React · TypeScript · Vite · Tailwind CSS · Supabase · PostgreSQL · Lucide 
 
 **ERP & Business Management**
 
-Enterprise management platform for inventory, multi counter sales, bookstore operations, and financial workflows.
+Enterprise management platform for inventory, multi-counter sales, bookstore operations, and financial workflows.
 
 **Technology**
 
@@ -89,9 +88,8 @@ Next.js · React · TypeScript · Tailwind CSS · Framer Motion · Vercel
 
 <img
   src="assets/id-dashboard.svg?v=5"
-  alt="Founder identification and real world statistics"
+  alt="Founder identification and project statistics"
   width="900"
-  style="max-width:100%;height:auto;"
 />
 
 <br><br>
@@ -100,7 +98,6 @@ Next.js · React · TypeScript · Tailwind CSS · Framer Motion · Vercel
   src="assets/connect.svg?v=5"
   alt="Connect with Khaqan Ahmad"
   width="900"
-  style="max-width:100%;height:auto;"
 />
 
 <br><br>
@@ -109,33 +106,19 @@ Next.js · React · TypeScript · Tailwind CSS · Framer Motion · Vercel
 
 <p>
   <a href="https://github.com/khaqanahmed2-afk">
-    <img
-      src="https://img.shields.io/badge/GitHub-khaqanahmed2--afk-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="GitHub"
-    />
+    <img src="https://img.shields.io/badge/GitHub-khaqanahmed2--afk-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/khaqan-ahmad-91299b40a">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-Khaqan_Ahmad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    />
+    <img src="https://img.shields.io/badge/LinkedIn-Khaqan_Ahmad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/khaqanlife">
-    <img
-      src="https://img.shields.io/badge/Instagram-%40khaqanlife-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
-      alt="Instagram"
-    />
+    <img src="https://img.shields.io/badge/Instagram-%40khaqanlife-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="mailto:khaqanbuilds@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Email-khaqanbuilds%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Email"
-    />
+    <img src="https://img.shields.io/badge/Email-khaqanbuilds%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
-<sub>
-  © 2026 Khaqan Ahmad · Founder &amp; Product Lead, MyZkool · India
-</sub>
+<sub>© 2026 Khaqan Ahmad · Founder &amp; Product Lead, MyZkool · India</sub>
 
 </div>
